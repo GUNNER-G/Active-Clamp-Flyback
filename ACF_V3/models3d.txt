@@ -1,0 +1,37 @@
+FPLIB|D:\Altium Designer\Project\ACF\ACF_V3\ACF_V3.PcbLib
+EDITFOOTPRINT|R 1206_L
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\R_1206.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|C 1812_L
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\C_1812.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|C 2220_L
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\C_2220.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|SOT-23
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\SOT-23.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|SOT-223
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\SOT-223.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|SOIC-8W_DWV
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\SOIC-8W_DWV.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|PPAK-SO8
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\PPAK-SO8.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|SMA_K1
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\SMA_K1.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|HDR2.54-LI-2x12P
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\HDR_2x12.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|CY-TH_P10.0-D12
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\CY_DE1.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|PQ2620-V_6x6_H1.2
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\PQ2620_6x6.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|C5
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\C5_X2.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|F1
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\F1_TR5.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|FILTER-TH_4P-L23.0-W13.8-744823220
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\L2_744823220.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|GBU_4P-L22.0-W3.6-P5.08
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\GBU4J.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|IND-TH_BD6.0-P2.50-D0.5
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\L_D6.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|PCBComponent_1 - duplicate
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\WJ500V_2P.step|Mechanical Layer 13|0|0|0|0|0|0|1
+EDITFOOTPRINT|RT1
+MODEL3D|D:\Altium Designer\Project\ACF\ACF_V3\3D\RT1_NTC.step|Mechanical Layer 13|0|0|0|0|0|0|1
