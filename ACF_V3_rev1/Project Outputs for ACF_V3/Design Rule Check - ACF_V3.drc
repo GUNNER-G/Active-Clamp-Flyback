@@ -1,0 +1,126 @@
+Protel Design System Design Rule Check
+PCB File : F:\aaa\ACF_V3(1)\ACF_V3_rev1\ACF_V3.PcbDoc
+Date     : 2026/12/24
+Time     : 16:31:25
+
+Processing Rule : Clearance Constraint (Gap=9.842mil) (InNetClass('SW')),(InNetClass('SW'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=98.425mil) (InNet('NetC6_2') and not (OnLayer('Mid-Layer 1') or OnLayer('Mid-Layer 2'))),(InNetClass('SW') and not (OnLayer('Mid-Layer 1') or OnLayer('Mid-Layer 2')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=23.622mil) (InNetClass('BUS')),(InNetClass('BUS'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=49.213mil) (InNet('NetT1_4')),(InNetClass('SW') or InNetClass('BUS'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=23.622mil) (InNet('NetC17_2')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=25.197mil) (InNet('NetC9_2') or InNet('NetD3_1')),(InNet('NetD6_1'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=98.425mil) (InNetClass('BUS') and not (OnLayer('Mid-Layer 1') or OnLayer('Mid-Layer 2'))),(InNetClass('SW') and not (OnLayer('Mid-Layer 1') or OnLayer('Mid-Layer 2')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=39.37mil) (InNetClass('AC') or InNetClass('BUS') or InNetClass('SW') or InNet('NetT1_4')),((OnLayer('Mid-Layer 1') or OnLayer('Mid-Layer 2')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=98.425mil) (InNetClass('AC') or InNetClass('BUS') or InNetClass('SW') or InNet('NetT1_4')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=7.874mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=23.622mil) (InNetClass('CH')),(InNetClass('CH') or InNetClass('BUS') or InNet('NetC103_1'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=49.213mil) (InNetClass('CH')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=39.37mil) ((InNetClass('AC') or InNetClass('BUS') or InNetClass('SW') or InNet('NetT1_4')) and (OnLayer('Mid-Layer 1') or OnLayer('Mid-Layer 2'))),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=59.06mil) ((InComponent('Q1') or InComponent('Q2')) and IsPad),(not IsPad and not InNet('PGND'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=39.37mil) (InComponent('Q2') and IsPad),(InComponent('Q2') and IsPad)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=39.37mil) (InComponent('Q1') and IsPad),(InComponent('Q1') and IsPad)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=7.48mil) (IsPad and InAnyComponent and not (InNetClass('AC') or InNetClass('BUS') or InNetClass('SW') or InNet('NetT1_4'))),(IsPad and InAnyComponent and not (InNetClass('AC') or InNetClass('BUS') or InNetClass('SW') or InNet('NetT1_4')))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=78mil) (InComponent('T1') and IsPad and InNet('NetC9_2')),(InComponent('T1') and IsPad and InNet('PGND'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=94mil) (InComponent('D101') and IsPad),(InComponent('D101') and IsPad)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=94mil) (InComponent('D2') and IsPad),(InComponent('D2') and IsPad)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=98.6mil) (InNetClass('AC') and not (InNet('NetF1_2') or InNet('NetP9_1'))),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=98.5mil) ((InNet('NetF1_2') or InNet('NetP9_1')) and IsPad),(IsPad)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=117.9mil) (InNet('NetF1_2') or InNet('NetP9_1')),(All)
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=19.685mil) ((InNet('NetC14_1') or InNet('NetC15_1') or InNet('NetP7_1')) and IsThruPin),(InNet('GND'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=316.5mil) (InNetClass('CAN')),(InAnyNet and not InNetClass('CAN'))
+Rule Violations :0
+
+Processing Rule : Clearance Constraint (Gap=314.764mil) (InNetClass('SEC')),(InAnyNet and not InNetClass('SEC'))
+Rule Violations :0
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=7.8mil) (Max=400mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Relief Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=196.85mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=4mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=10mil) (Disabled)(All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1574.803mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 0
+Waived Violations : 0
+Time Elapsed        : 00:00:00
